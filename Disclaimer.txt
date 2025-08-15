@@ -1,0 +1,42 @@
+# Legal Disclaimer
+
+## Usage Terms
+KAREEM AIR is a security assessment tool designed for:
+- Authorized penetration testing
+- Network security research
+- Educational purposes
+- Personal network troubleshooting
+
+## Strict Prohibitions
+You **may not** use this software to:
+- Access networks without explicit permission
+- Disrupt network services illegally
+- Violate privacy laws or regulations
+- Conduct any unlawful activities
+
+## No Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+## Liability Limitation
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## Legal Compliance
+Users are solely responsible for:
+- Obtaining proper authorization before scanning/testing any network
+- Complying with all applicable laws (Computer Fraud and Abuse Act, GDPR, etc.)
+- Ethical use of the tool's capabilities
+
+## Security Researcher Notice
+If you discover vulnerabilities using this tool:
+1. Do not exploit them without permission
+2. Report findings responsibly to the affected parties
+3. Allow reasonable time for remediation
+4. Maintain strict confidentiality
+
+## Acknowledgement
+By using this software, you confirm that:
+1. You have read and understood this disclaimer
+2. You accept full responsibility for your actions
+3. You will use the tool only for lawful purposes
+
+Last Updated: 2025-08-16
